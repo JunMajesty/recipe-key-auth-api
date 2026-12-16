@@ -1,0 +1,6 @@
+rows in table: 50000
+rounds per query: 50 (median reported)
+upstream unbounded SELECT * : 89.979 ms
+fork paginated LIMIT 20 : 0.341 ms
+speedup : 263.83x
+note: local SQLite disk file; numbers are from this run only.
