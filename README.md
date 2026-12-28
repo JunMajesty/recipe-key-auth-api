@@ -1,11 +1,6 @@
 # recipe-key-auth-api
 
-基于真实开源项目 [`haukurk/flask-restapi-recipe`](https://github.com/haukurk/flask-restapi-recipe) 的 fork 改造，用于展示后端工程能力：读懂源码、定位问题、做可验证的改进、编写集成测试、生成文档与压测数据。
 
-- 上游作者：haukurk
-- 上游许可证：MIT（见 `LICENSE`）
-- 本仓库保留上游 MIT 许可与版权声明
-- 上游的架构与接口形态归功于原作者
 
 ## 真实改造点
 
